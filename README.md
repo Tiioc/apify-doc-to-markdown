@@ -1,11 +1,17 @@
 # Documents to Markdown (Apify Actor)
 
+**Turns PDF, Word and PowerPoint files (and scanned pages) into clean Markdown. For people building AI search and chatbots who need their documents in a format AI tools can read.**
+
+Live on the Apify Store: [apify.com/tedock/doc-to-markdown](https://apify.com/tedock/doc-to-markdown)
+
+![Store page](assets/store-page.png)
+
+*Built by directing AI (Claude); I design, test and run it.*
+
 Turns PDF, Word (DOCX) and PowerPoint (PPTX) files into clean Markdown for AI tools and search. Scanned PDFs and photos of pages are read with OCR. It keeps headings, lists and simple tables, and can split a document into page-numbered chunks with token counts, ready for RAG and vector databases.
 
-**Try it on the Apify Store:** https://apify.com/tedock/doc-to-markdown
 
 > This repo is a showcase of what the tool does. The code is not published here.
-> Built by directing AI (Claude); I design, test and run it.
 
 ## What it does
 
